@@ -1,0 +1,7 @@
+prod.env
+
+dev/**
+!dev/gen_cert.sh
+!dev/notes.md
+!dev/certs
+!dev/sudoku_detector.py

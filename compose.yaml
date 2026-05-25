@@ -1,0 +1,11 @@
+services:
+  sudoku-solver:
+    image: sudoku-solver:final    
+    tty: true
+    ports:
+      - "8443:8080"
+    env_file:
+      - ./prod.env
+    volumes:
+      - ./dev/certs:/sudoku-app/certs:ro
+    command: ./sudoku-solver

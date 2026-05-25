@@ -70,6 +70,7 @@ Bot accepts an image of a sudoku puzzle and answers with a solution image.
 
 -  Generate self-signed certificate (skip if you already have a certificate)
 ```bash
+mkdir dev/certs
 sudo ./dev/gen_cert.sh dev/certs $YOUR_DOMAIN_NAME
 ```
 - Fill prod.env with environment properties (bot token, webhook url, path to certificate and key):
